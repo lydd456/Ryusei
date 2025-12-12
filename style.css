@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Geom:ital,wght@0,300..900;1,300..900&family=Lexend:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+/*geom font*/
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Geom:ital,wght@0,300..900;1,300..900&family=Lexend:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Sekuya&display=swap');
+/*sekuya font*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: url('flashlight.png') 0 0,auto;
+    /*0 0 means the pointer is top left corner of the image*/
+    /*auto means use default cursor if the custom one fails*/
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-size: cover;
+    background-position: center;
+    background-image: url('background.jpg');
+    overflow-x: hidden;
+}
+
+#intro {
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+}
+
+header{
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    height: 20%;
+    margin: 1% 5%;
+    padding: 0% 4%;
+    font-family: 'geom';
+}
+
+#who{
+    display: flex;
+    align-items: center;
+}
+
+.ryusei{
+    width: 4rem;
+    margin-right: 1rem;
+    background-color:rgb(209, 209, 255);
+    border-radius: 50%;
+}
+
+.ryuseiText{
+    font-size: 1.3rem;
+    color: rgb(209, 209, 255);
+}
+
+.ryusei:hover{
+    background-color: white;
+    box-shadow: 0 0 20px rgb(255,255,0);
+}
+
+.ryuseiText:hover{
+    color: white;
+    text-shadow: 0 0 20px rgb(255, 255, 0);
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 3vw;
+    font-size: 0.9rem;
+}
+
+nav a{
+    color: rgb(209, 209, 255);
+}
+
+nav a:hover{
+    color: white;
+    text-shadow: 0 0 20px rgb(255, 255, 0);
+    cursor: url('flashlight.png') 0 0,auto;
+}
+
+#about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    width: 100%;
+    height: 70%;
+}
+
+.aboutImage{
+    position: relative;
+    width: 30%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.aboutImage img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border: solid 1px white;
+    border-radius: 5%;
+    animation: swipe infinite 9s linear; 
+}
+
+.aboutImage img:nth-child(1){
+    animation-delay: 0s;
+}
+
+.aboutImage img:nth-child(2){
+    animation-delay: 3s;
+}
+
+.aboutImage img:nth-child(3){
+    animation-delay: 6s;
+}
+
+@keyframes swipe{
+    0%{opacity: 0; transform: translateX(100%);}
+    10%{opacity: 1; transform: translateX(0%);}
+    30%{opacity: 1; transform: translateX(0%);}
+    40%{opacity: 0; transform: translateX(-100%);}
+    100%{opacity: 0; transform: translateX(-100%);}
+}
+
+.aboutText{
+    color: rgb(209, 209, 255);
+    width: 35%;
+}
+
+.aboutText h1{
+    font-family: 'sekuya';
+    margin-bottom: 5%;
+    font-size: 300%;
+}
+
+.aboutText h1:hover, .aboutText h3:hover, .buttonInsta:hover{
+    color: white;
+    text-shadow: 0 0 20px rgb(255, 255, 0);
+}
+
+.aboutText h3{
+    font-family: 'geom';
+}
+
+.buttonInsta{
+    width: 100%;
+    margin-top:5%;
+    padding: 2% 5%;
+    border: solid 1px rgb(57, 57, 255);
+    background-color:rgb(184, 184, 255,0.1);
+    border-radius: 5%;
+    color: rgb(209, 209, 255);
+    font-family: 'geom';
+}
+
+#activity{
+    width: 100vw;
+    height: 100vh;
+    text-align: center;
+}
+
+#activity h1{
+    font-family: 'sekuya';
+    color: rgb(209, 209, 255);
+    font-size: 250%;
+}
+
+#activity h1:hover, #activity h3:hover{
+    color: white;
+    text-shadow: 0 0 20px rgb(255, 255, 0);
+}
+
+#events{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    /*this means create 2 equal width columns, each takes 1 fraction of available space*/
+    gap: 10%;
+    row-gap: 0%;
+    color: rgb(209, 209, 255);
+    margin: 3% 10%;
+}
+
+.specific img, .specific2 img{
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+    margin-bottom: 5%; 
+}
+
+.specific2 img{
+    margin-top: -10%;
+}
+
+#events h3{
+    font-family: 'geom';
+}
